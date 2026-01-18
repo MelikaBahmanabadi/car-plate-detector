@@ -1,20 +1,19 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+## Car Plate Detection Pipeline
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+<p>In this project a pipline is created which reads images from a repositiry and detects plates if exist in images. maybe one or more plates exist in an image. Then characters from each plate will be predicted and prediction will be save in json and text format in a directory.</p>
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+In this pipeline we have 2 models:
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+1) <code>plate_detector.pt</code> for detecting the plate in images.
+2) <code>best.pt</code> for predicting the plate text.
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+
+Besides we have <code>real_data.yaml</code>. This is for defining the numbers and alphabets that will be predict via model.
+
+Some other directories:
+
+    .IMG_DIR = This directory is for images for prediction.
+    .VIS_OUT = This directory is for implementing the predicted chars on the plates in images.
+    .LAB_OUT = This directory is for predicted plate labels.
+    .TXT_OUT = This directory is for predicted plate text.
+    .JSON_OUT = This directory is for predicted plate json.
