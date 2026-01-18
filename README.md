@@ -12,8 +12,8 @@ Besides we have <code>real_data.yaml</code>. This is for defining the numbers an
 
 Some other directories:
 
-    .IMG_DIR = This directory is for images for prediction.
-    .VIS_OUT = This directory is for implementing the predicted chars on the plates in images.
-    .LAB_OUT = This directory is for predicted plate labels.
-    .TXT_OUT = This directory is for predicted plate text.
-    .JSON_OUT = This directory is for predicted plate json.
+*   IMG_DIR = This directory is for images for prediction.
+*   VIS_OUT = This directory is for implementing the predicted chars on the plates in images.
+*   LAB_OUT = This directory is for predicted plate labels.
+*   TXT_OUT = This directory is for predicted plate text.
+*   JSON_OUT = This directory is for predicted plate json.
