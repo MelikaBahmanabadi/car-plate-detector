@@ -37,7 +37,7 @@ The API requires the following model files in the specified directories:
 
 1. **Clone the repository**
 ```bash
-git clone <your-repo-url>
+git clone https://azuredevops.ime.co.ir/ICT-Collection/Intelligent-Systems/_git/car-plate-detector
 cd license-plate-api
 ```
 
