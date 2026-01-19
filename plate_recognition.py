@@ -464,7 +464,7 @@ if __name__ == "__main__":
     pipeline = PlatePipeline(
         plate_detector_weights="./plate_detector.pt",
         plate_class_name="کل ناحیه پلاک",
-        char_detector_weights=r"./best.pt",
+        char_detector_weights=r"./models/14041017-e100/best.pt",
         char_data_yaml=r"./real_data.yaml",
         plate_conf=0.5,
         char_conf=0.3,
@@ -474,11 +474,11 @@ if __name__ == "__main__":
         max_chars=8,
     )
 
-    IMG_DIR = r"dataset\CAR\2\car_img-test\test"
-    VIS_OUT = r"dataset\CAR\2\car_img-test\test\prediction\vis"
-    LAB_OUT = r"dataset\CAR\2\car_img-test\test\prediction\labels"
-    TXT_OUT = r"dataset\CAR\2\car_img-test\test\prediction\plates_text"
-    JSON_OUT = r"dataset\CAR\2\car_img-test\test\prediction\plates_json"
+    IMG_DIR = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test"
+    VIS_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\vis"
+    LAB_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\labels"
+    TXT_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\plates_text"
+    JSON_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\plates_json"
 
     pipeline.predict_directory(
         img_dir=IMG_DIR,

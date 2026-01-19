@@ -1,7 +1,3 @@
-path: yolo_char
-
-train: images/train
-val: images/val
 
 nc: 40
 names:
