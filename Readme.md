@@ -272,5 +272,3 @@ For issues and questions:
 - Enable logging for detailed debugging information
 
 ---
-
-**Note**: Make sure all model files are properly trained and compatible with the expected Iranian license plate format before deployment.
