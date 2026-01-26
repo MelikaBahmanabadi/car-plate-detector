@@ -379,80 +379,35 @@ class PlatePipeline:
                     third_digit_partition = ""
                     fourth_digit_partition = ""
                     fifth_digit_partition = ""
-                    sixth_digit_partition = "" 
+                    sixth_digit_partition = ""  
 
-                    if len(digit_list) == 1:
-                        zero_digit_partition = digits_str.split(" ")[0]
-                        first_digit_partition = ""
-                        second_digit_partition = ""
-                        third_digit_partition = ""
-                        fourth_digit_partition = ""
-                        fifth_digit_partition = ""
-                        sixth_digit_partition = ""
-                  
-                    elif len(digit_list) == 2:
-                        zero_digit_partition = digits_str.split(" ")[0]
-                        first_digit_partition = digits_str.split(" ")[1]
-                        second_digit_partition = ""
-                        third_digit_partition = ""
-                        fourth_digit_partition = ""
-                        fifth_digit_partition = ""
-                        sixth_digit_partition = ""
-             
-                    elif len(digit_list) ==3:
-                        zero_digit_partition = digits_str.split(" ")[0]
-                        first_digit_partition = digits_str.split(" ")[1]
-                        second_digit_partition = digits_str.split(" ")[2]
-                        third_digit_partition = ""
-                        fourth_digit_partition = ""
-                        fifth_digit_partition = ""
-                        sixth_digit_partition = ""                   
-
-                    elif len(digit_list) ==4:
-                        zero_digit_partition = digits_str.split(" ")[0]
-                        first_digit_partition = digits_str.split(" ")[1]
-                        second_digit_partition = digits_str.split(" ")[2]
-                        third_digit_partition = digits_str.split(" ")[3]
-                        fourth_digit_partition = ""
-                        fifth_digit_partition = ""
-                        sixth_digit_partition = ""                     
-
-                    elif len(digit_list) ==5:
+                    if len(digit_list) ==7 and letter_str !=None:
                         zero_digit_partition = digits_str.split(" ")[0]
                         first_digit_partition = digits_str.split(" ")[1]
                         second_digit_partition = digits_str.split(" ")[2]
                         third_digit_partition = digits_str.split(" ")[3]
                         fourth_digit_partition = digits_str.split(" ")[4]
-                        fifth_digit_partition = ""
-                        sixth_digit_partition = ""
+                        fifth_digit_partition = digits_str.split(" ")[5]
+                        sixth_digit_partition = digits_str.split(" ")[6]   
+
+                        data = {
+                         "image": img_path,
+                         "p1" : zero_digit_partition + first_digit_partition,
+                         "p2" : letter_str,
+                         "p3" : second_digit_partition + third_digit_partition +fourth_digit_partition,
+                         "p4" : fifth_digit_partition + sixth_digit_partition 
+                        }
+
+                        json.dump(data, f, ensure_ascii=False, indent=2)
                     
-                    elif len(digit_list) ==6:
-                        zero_digit_partition = digits_str.split(" ")[0]
-                        first_digit_partition = digits_str.split(" ")[1]
-                        second_digit_partition = digits_str.split(" ")[2]
-                        third_digit_partition = digits_str.split(" ")[3]
-                        fourth_digit_partition = digits_str.split(" ")[4]
-                        fifth_digit_partition = digits_str.split(" ")[5]
-                        sixth_digit_partition = ""   
+                    else:
+                        data = {
+                         "image": img_path,
+                         "error" : "Plate not detected."
+                        }
 
-                    elif len(digit_list) ==7:
-                        zero_digit_partition = digits_str.split(" ")[0]
-                        first_digit_partition = digits_str.split(" ")[1]
-                        second_digit_partition = digits_str.split(" ")[2]
-                        third_digit_partition = digits_str.split(" ")[3]
-                        fourth_digit_partition = digits_str.split(" ")[4]
-                        fifth_digit_partition = digits_str.split(" ")[5]
-                        sixth_digit_partition = digits_str.split(" ")[6]    
+                        json.dump(data, f, ensure_ascii=False, indent=2)
 
-
-                    data = {
-                        "image": img_path,
-                        "p1" : zero_digit_partition + first_digit_partition,
-                        "p2" : letter_str,
-                        "p3" : second_digit_partition + third_digit_partition +fourth_digit_partition,
-                        "p4" : fifth_digit_partition + sixth_digit_partition
-                    }
-                    json.dump(data, f, ensure_ascii=False, indent=2)
                    
             print(f"[OK] {fn}: plates={len(preds)} | vis={vis_path} | labels={label_path} | text={text_path}")
 
@@ -462,7 +417,7 @@ class PlatePipeline:
 # =========================
 if __name__ == "__main__":
     pipeline = PlatePipeline(
-        plate_detector_weights="./plate_detector.pt",
+        plate_detector_weights="./models/car_plate_detector.pt",
         plate_class_name="کل ناحیه پلاک",
         char_detector_weights=r"./models/14041017-e100/best.pt",
         char_data_yaml=r"./real_data.yaml",
@@ -474,11 +429,11 @@ if __name__ == "__main__":
         max_chars=8,
     )
 
-    IMG_DIR = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test"
-    VIS_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\vis"
-    LAB_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\labels"
-    TXT_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\plates_text"
-    JSON_OUT = r"E:\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\plates_json"
+    IMG_DIR = r"E:\local\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test"
+    VIS_OUT = r"E:\local\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\vis"
+    LAB_OUT = r"E:\local\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\labels"
+    TXT_OUT = r"E:\local\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\plates_text"
+    JSON_OUT = r"E:\local\AIProjects\car-plate-detection\dataset\CAR\2\car_img-test\test\prediction\plates_json"
 
     pipeline.predict_directory(
         img_dir=IMG_DIR,
