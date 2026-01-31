@@ -400,8 +400,6 @@ GET /api/items/{id}
 
 ## 📚 References & Credits
 
-- Awesome README Templates
-
 - YOLOv8 Documentation
 
 - [Iranian License Plate Generator](https://github.com/barzansaeedpour/iranian-license-plate-generator)
