@@ -288,7 +288,7 @@ names:
 
 | Special Vehicles |
 | ---------------- |
-|                  |
+| <p align="center"><a href="https://azuredevops.ime.co.ir/ICT-Collection/4cbe21ce-d7a0-46b4-bab6-26360a8db5d3/_apis/git/repositories/9562e5bc-403d-4cc2-ab26-191421525dd2/items?path=/readme_images/special_veichle_01.jpg&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=api_develop&resolveLfs=true&%24format=octetStream&api-version=5.0"><img src="https://azuredevops.ime.co.ir/ICT-Collection/4cbe21ce-d7a0-46b4-bab6-26360a8db5d3/_apis/git/repositories/9562e5bc-403d-4cc2-ab26-191421525dd2/items?path=/readme_images/special_veichle_01.jpg&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=api_develop&resolveLfs=true&%24format=octetStream&api-version=5.0" width="300"/></a> &nbsp;&nbsp; <a href="https://azuredevops.ime.co.ir/ICT-Collection/4cbe21ce-d7a0-46b4-bab6-26360a8db5d3/_apis/git/repositories/9562e5bc-403d-4cc2-ab26-191421525dd2/items?path=/readme_images/special_veichle_02.jpg&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=api_develop&resolveLfs=true&%24format=octetStream&api-version=5.0"><img src="https://azuredevops.ime.co.ir/ICT-Collection/4cbe21ce-d7a0-46b4-bab6-26360a8db5d3/_apis/git/repositories/9562e5bc-403d-4cc2-ab26-191421525dd2/items?path=/readme_images/special_veichle_02.jpg&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=api_develop&resolveLfs=true&%24format=octetStream&api-version=5.0" width="300"/></a></p> |
 
 | Perspective Distortion |
 | ---------------------- |
