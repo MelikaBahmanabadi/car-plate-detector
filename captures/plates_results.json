@@ -1,0 +1,483 @@
+[
+    {
+        "image_name": "capture_20261021-095517-905.jpg",
+        "processed_at": "2026-10-21T09:55:26",
+        "success": true,
+        "plates_count": 2,
+        "plates": [
+            {
+                "pred_text": "1 2 3 4 5 | ک",
+                "plate_conf": 0.8338801860809326,
+                "char_count": 6,
+                "bbox_xyxy": [
+                    162,
+                    212,
+                    538,
+                    323
+                ],
+                "p1": "12",
+                "p2": "ک",
+                "p3": "345",
+                "p4": ""
+            },
+            {
+                "pred_text": "1 2 3 4 5 1 1 | ژ",
+                "plate_conf": 0.778066873550415,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    170,
+                    118,
+                    544,
+                    244
+                ],
+                "p1": "12",
+                "p2": "ژ",
+                "p3": "345",
+                "p4": "11"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-100942-207.jpg",
+        "processed_at": "2026-10-21T10:09:44",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8460552096366882,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    159,
+                    315,
+                    417,
+                    377
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101000-523.jpg",
+        "processed_at": "2026-10-21T10:10:02",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8443018198013306,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    223,
+                    287,
+                    341,
+                    320
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101015-865.jpg",
+        "processed_at": "2026-10-21T10:10:18",
+        "success": true,
+        "plates_count": 0,
+        "plates": []
+    },
+    {
+        "image_name": "capture_20261021-101035-084.jpg",
+        "processed_at": "2026-10-21T10:10:37",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8334850668907166,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    273,
+                    371,
+                    384,
+                    398
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101047-178.jpg",
+        "processed_at": "2026-10-21T10:10:49",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 | ل",
+                "plate_conf": 0.8527606129646301,
+                "char_count": 7,
+                "bbox_xyxy": [
+                    212,
+                    302,
+                    299,
+                    334
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "4"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101059-211.jpg",
+        "processed_at": "2026-10-21T10:11:01",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8479238152503967,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    229,
+                    263,
+                    314,
+                    283
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101107-386.jpg",
+        "processed_at": "2026-10-21T10:11:09",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8546515107154846,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    283,
+                    287,
+                    357,
+                    304
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101118-844.jpg",
+        "processed_at": "2026-10-21T10:11:21",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8484365940093994,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    329,
+                    336,
+                    394,
+                    351
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101126-204.jpg",
+        "processed_at": "2026-10-21T10:11:28",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8339245319366455,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    303,
+                    325,
+                    361,
+                    338
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101134-683.jpg",
+        "processed_at": "2026-10-21T10:11:36",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8159307837486267,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    328,
+                    299,
+                    380,
+                    311
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101159-548.jpg",
+        "processed_at": "2026-10-21T10:12:01",
+        "success": true,
+        "plates_count": 2,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.842096209526062,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    311,
+                    354,
+                    368,
+                    371
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            },
+            {
+                "pred_text": "6 9 2 9 5 5 | س",
+                "plate_conf": 0.7819316387176514,
+                "char_count": 7,
+                "bbox_xyxy": [
+                    598,
+                    325,
+                    639,
+                    339
+                ],
+                "p1": "69",
+                "p2": "س",
+                "p3": "295",
+                "p4": "5"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101226-812.jpg",
+        "processed_at": "2026-10-21T10:12:29",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8528577089309692,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    368,
+                    418,
+                    424,
+                    438
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101314-764.jpg",
+        "processed_at": "2026-10-21T10:13:17",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "9 8 9 1 1 4 0 | ل",
+                "plate_conf": 0.8625457286834717,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    379,
+                    388,
+                    528,
+                    439
+                ],
+                "p1": "98",
+                "p2": "ل",
+                "p3": "911",
+                "p4": "40"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101328-940.jpg",
+        "processed_at": "2026-10-21T10:13:31",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "6 9 2 9 5 5 0 | س",
+                "plate_conf": 0.8426030278205872,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    358,
+                    223,
+                    499,
+                    265
+                ],
+                "p1": "69",
+                "p2": "س",
+                "p3": "295",
+                "p4": "50"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101619-019.jpg",
+        "processed_at": "2026-10-21T10:16:21",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "7 1 5 7 4 5 0 | ج",
+                "plate_conf": 0.8784487247467041,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    375,
+                    233,
+                    473,
+                    263
+                ],
+                "p1": "71",
+                "p2": "ج",
+                "p3": "574",
+                "p4": "50"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101631-068.jpg",
+        "processed_at": "2026-10-21T10:16:33",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "6 7 3 6 9 5 0 | ه",
+                "plate_conf": 0.8455755114555359,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    252,
+                    207,
+                    390,
+                    245
+                ],
+                "p1": "67",
+                "p2": "ه",
+                "p3": "369",
+                "p4": "50"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101642-316.jpg",
+        "processed_at": "2026-10-21T10:16:44",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "3 1 5 7 7 6 0 | ج",
+                "plate_conf": 0.8573492765426636,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    312,
+                    229,
+                    430,
+                    262
+                ],
+                "p1": "31",
+                "p2": "ج",
+                "p3": "577",
+                "p4": "60"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101714-765.jpg",
+        "processed_at": "2026-10-21T10:17:16",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "5 5 1 9 8 4 4 | ی",
+                "plate_conf": 0.8687372803688049,
+                "char_count": 8,
+                "bbox_xyxy": [
+                    230,
+                    265,
+                    360,
+                    312
+                ],
+                "p1": "55",
+                "p2": "ی",
+                "p3": "198",
+                "p4": "44"
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101728-971.jpg",
+        "processed_at": "2026-10-21T10:17:31",
+        "success": true,
+        "plates_count": 1,
+        "plates": [
+            {
+                "pred_text": "5 5 1 9 8 | ی",
+                "plate_conf": 0.8059151768684387,
+                "char_count": 6,
+                "bbox_xyxy": [
+                    246,
+                    196,
+                    376,
+                    237
+                ],
+                "p1": "55",
+                "p2": "ی",
+                "p3": "198",
+                "p4": ""
+            }
+        ]
+    },
+    {
+        "image_name": "capture_20261021-101740-172.jpg",
+        "processed_at": "2026-10-21T10:17:42",
+        "success": true,
+        "plates_count": 0,
+        "plates": []
+    }
+]
